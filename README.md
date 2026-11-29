@@ -58,7 +58,4 @@ Each regional NSG is associated with the workload subnet and has these custom ru
 | 120 | Outbound | Allow-HTTP-Outbound | TCP 80 to Internet service tag |
 | 130 | Outbound | Allow-HTTPS-Outbound | TCP 443 to Internet service tag |
 
-Azure's built-in outbound rules still apply to traffic that does not match these custom outbound rules. The inbound SSH rule only protects the VM if you replace the example CIDR with your current public IP in CIDR notation, usually a /32.
-
-
 To be continued.
