@@ -1,5 +1,7 @@
 # Azure-Global-VNet-Peering (Bicep)
 
+ONGOING PROJECT
+
 This is a real world project I worked on for a client together with colleagues. It was my first Azure project and I tried to reproduce it in my free time to demonstrate my Azure journey.
 
 It deploys two regional VNets, explicit subnet-level NSG rules, one zonal Ubuntu VM per region, global VNet peering, private DNS, and one centralized Azure Bastion host for SSH administration. The VMs have no public IP addresses.
