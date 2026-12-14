@@ -1,0 +1,20 @@
+﻿using '../infra/main.bicep'
+param westLocation = 'westus2'
+param eastLocation = 'eastus2'
+param westZone = '1'
+param eastZone = '1'
+param vmSize = 'Standard_B2s'
+param adminUsername = 'test22'
+param adminSshPublicKey = 'YOUR_SSH_ED25519_PUBLIC_KEY'
+param alertEmail = 'your-email@example.com'
+param dnsZoneName = 'lab.internal'
+param tags = {
+  project: 'global-vnet-peering-lab'
+  environment: 'learning'
+  owner: 'your-name'
+  managedBy: 'bicep'
+}
+
+
+
+

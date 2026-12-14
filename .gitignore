@@ -1,0 +1,21 @@
+﻿# Local parameter files contain your SSH public key and administrator IP.
+parameters/*.bicepparam
+
+# Bicep compiler output.
+build/
+infra/main.json
+infra/modules/region.json
+
+# Private keys and local credentials must never be committed.
+*.pem
+*.ppk
+*.key
+id_rsa
+id_ed25519
+.ssh/
+.env
+
+# Local editor and OS files.
+.vscode/
+.DS_Store
+Thumbs.db

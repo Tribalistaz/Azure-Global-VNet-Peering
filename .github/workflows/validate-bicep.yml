@@ -1,0 +1,35 @@
+﻿name: Validate Bicep
+
+on:
+  push:
+    paths:
+      - 'infra/**'
+      - 'parameters/**'
+      - '.github/workflows/validate-bicep.yml'
+  pull_request:
+    paths:
+      - 'infra/**'
+      - 'parameters/**'
+      - '.github/workflows/validate-bicep.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and lint Bicep
+        uses: azure/CLI@v2
+        with:
+          inlineScript: |
+            az bicep install
+            mkdir -p build
+            az bicep build --file infra/main.bicep --outfile build/main.json
+            az bicep build --file infra/modules/region.bicep --outfile build/region.json
+            cp parameters/dev.bicepparam.example build/dev.bicepparam
+            az bicep build-params build/dev.bicepparam --outfile build/dev.parameters.json
+            az bicep lint --file infra/main.bicep
+            az bicep lint --file infra/modules/region.bicep
