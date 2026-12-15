@@ -91,13 +91,6 @@ The workload subnet NSGs use these custom rules:
 
 Azure's default outbound rules still apply to outbound traffic not matched by these custom rules. The VMs have private IPs only. SSH administration goes through Bastion; the Bastion public endpoint is not an SSH endpoint on either VM.
 
-## Prerequisites and cost
-
-- Azure CLI and an Azure subscription with permissions to deploy virtual networks, peering, Bastion, VMs, DNS resources, and resource-group deployments.
-- A VM size quota and availability in both selected zones. **Standard_B2s** is the default; check both regions before deployment.
-- An SSH key pair. Only the public key goes in the local parameter file.
-- Azure Bastion Basic is a billable service while deployed. The two VMs, managed OS disks, Bastion public IP, and inter-region peering data transfer can also incur charges. Review current rates in the [Azure pricing calculator](https://azure.microsoft.com/pricing/calculator/) and delete the resource group after the lab.
-
 Default regions are **West US 2** and **East US 2**, zone 1.
 
 ## Prepare your local parameters
