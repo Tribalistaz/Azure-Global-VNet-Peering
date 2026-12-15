@@ -68,7 +68,6 @@ One Bastion in West provides browser-based SSH to both VNets over private IPs. B
 
 - **infra/main.bicep** — root deployment; creates two regional modules, both peerings, Bastion, private DNS, a Log Analytics workspace, Linux data collection rule, alert group, CPU alerts, and Bastion diagnostics.
 - **infra/modules/region.bicep** — reusable VNet, subnet, NSG, NIC, and zonal Ubuntu VM.
-- **docs/architecture.mmd** — standalone architecture diagram source.
 - **parameters/dev.bicepparam.example** — safe starter parameters. Copy it to **dev.bicepparam** and replace the sample SSH public key.
 - **scripts/validate.ps1** — compile templates and example parameters, then lint both templates.
 - **scripts/test-connectivity.ps1** — run DNS resolution and ping checks in both directions with Azure VM Run Command.
