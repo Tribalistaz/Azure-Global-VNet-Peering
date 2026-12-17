@@ -1,6 +1,7 @@
 # Azure-Global-VNet-Peering (Bicep)
 
-ONGOING PROJECT
+ONGOING PROJECT - THEORETICAL AND NOT YET IMPLEMENTED IN AZURE 
+TO BE TESTED
 
 This is a real world project I worked on for a client together with colleagues. It was my first Azure project and I tried to reproduce it in my free time to demonstrate my Azure journey.
 
